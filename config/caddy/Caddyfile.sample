@@ -1,0 +1,8 @@
+ha.your-tailnet.ts.net {
+	reverse_proxy /ha/* tailscale:8123
+
+	# Simple homepage in srv/ that shows links to apps.
+
+	root * /srv
+	file_server
+}
